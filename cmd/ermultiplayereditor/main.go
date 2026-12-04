@@ -7,7 +7,6 @@ import (
 
 	"gioui.org/app"
 	"gioui.org/op"
-	"gioui.org/unit"
 
 	"github.com/DrippingSoup22/ER_multiplayer_editor/internal/ui"
 )
@@ -15,11 +14,14 @@ import (
 func main() {
 	go func() {
 		w := new(app.Window)
-		w.Option(app.Title("ER Multiplayer Editor"), app.Size(unit.Dp(1180), unit.Dp(760)), app.MinSize(unit.Dp(900), unit.Dp(560)))
 		state := ui.New(w)
+		// A window, or full screen if Settings says so (the default). Esc asks
+		// to close it: a full screen window has no title bar.
+		w.Option(state.WindowOptions()...)
 		if path := os.Getenv("ER_EDITOR_SAVE"); path != "" {
 			state.Load(path)
 		}
+		asked := false
 		var ops op.Ops
 		for {
 			switch e := w.Event().(type) {
@@ -29,6 +31,10 @@ func main() {
 				}
 				os.Exit(0)
 			case app.FrameEvent:
+				if !asked { // see EnsureFullScreen
+					asked = true
+					state.EnsureFullScreen()
+				}
 				gtx := app.NewContext(&ops, e)
 				state.Layout(gtx)
 				e.Frame(gtx.Ops)

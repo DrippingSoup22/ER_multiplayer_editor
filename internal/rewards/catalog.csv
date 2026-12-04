@@ -1,0 +1,434 @@
+id,name,group,maxNum,category
+50110000,Bone Arrow,Arrows and bolts,99,2
+50030000,Bone Arrow (Fletched),Arrows and bolts,99,2
+50270000,Magicbone Arrow,Arrows and bolts,99,2
+50260000,Magicbone Arrow (Fletched),Arrows and bolts,99,2
+50140000,Firebone Arrow,Arrows and bolts,99,2
+50130000,Firebone Arrow (Fletched),Arrows and bolts,99,2
+50210000,Lightningbone Arrow,Arrows and bolts,99,2
+50200000,Lightningbone Arrow (Fletched),Arrows and bolts,99,2
+50290000,Haligbone Arrow,Arrows and bolts,99,2
+50280000,Haligbone Arrow (Fletched),Arrows and bolts,99,2
+50160000,Poisonbone Arrow,Arrows and bolts,99,2
+50150000,Poisonbone Arrow (Fletched),Arrows and bolts,99,2
+50350000,Rotbone Arrow,Arrows and bolts,99,2
+50340000,Rotbone Arrow (Fletched),Arrows and bolts,99,2
+50310000,Bloodbone Arrow,Arrows and bolts,99,2
+50300000,Bloodbone Arrow (Fletched),Arrows and bolts,99,2
+50330000,Coldbone Arrow,Arrows and bolts,99,2
+50320000,Coldbone Arrow (Fletched),Arrows and bolts,99,2
+50180000,Sleepbone Arrow,Arrows and bolts,99,2
+50170000,Sleepbone Arrow (Fletched),Arrows and bolts,99,2
+50230000,Shattershard Arrow,Arrows and bolts,99,2
+50060000,Shattershard Arrow (Fletched),Arrows and bolts,99,2
+50220000,Rainbow Stone Arrow,Arrows and bolts,99,2
+50080000,Rainbow Stone Arrow (Fletched),Arrows and bolts,99,2
+50550000,Piquebone Arrow,Arrows and bolts,99,2
+50540000,Piquebone Arrow (Fletched),Arrows and bolts,99,2
+50190000,Stormwing Bone Arrow,Arrows and bolts,99,2
+50000000,Arrow,Arrows and bolts,99,2
+50100000,Dwelling Arrow,Arrows and bolts,99,2
+50010000,Fire Arrow,Arrows and bolts,99,2
+50090000,Golden Arrow,Arrows and bolts,99,2
+50020000,Serpent Arrow,Arrows and bolts,99,2
+50240000,Spiritflame Arrow,Arrows and bolts,99,2
+50040000,St. Trina's Arrow,Arrows and bolts,99,2
+51060000,Bone Great Arrow,Arrows and bolts,30,2
+51050000,Bone Great Arrow (Fletched),Arrows and bolts,30,2
+51000000,Great Arrow,Arrows and bolts,30,2
+51010000,Golem's Great Arrow,Arrows and bolts,30,2
+51030000,Golem's Magic Arrow,Arrows and bolts,30,2
+51020000,Golden Great Arrow,Arrows and bolts,30,2
+51040000,Radahn's Spear,Arrows and bolts,30,2
+51500000,Igon's Harpoon,Arrows and bolts,30,2
+52090000,Bone Bolt,Arrows and bolts,99,2
+52120000,Magicbone Bolt,Arrows and bolts,99,2
+52100000,Firebone Bolt,Arrows and bolts,99,2
+52110000,Lightningbone Bolt,Arrows and bolts,99,2
+52130000,Haligbone Bolt,Arrows and bolts,99,2
+52140000,Poisonbone Bolt,Arrows and bolts,99,2
+52170000,Rotbone Bolt,Arrows and bolts,99,2
+52150000,Bloodbone Bolt,Arrows and bolts,99,2
+52160000,Coldbone Bolt,Arrows and bolts,99,2
+52180000,Sleepbone Bolt,Arrows and bolts,99,2
+52520000,Piquebone Bolt,Arrows and bolts,99,2
+52000000,Bolt,Arrows and bolts,99,2
+52080000,Lordsworn's Bolt,Arrows and bolts,99,2
+52050000,Meteor Bolt,Arrows and bolts,99,2
+52190000,Flaming Bolt,Arrows and bolts,99,2
+52060000,Explosive Bolt,Arrows and bolts,99,2
+52020000,Perfumer's Bolt,Arrows and bolts,99,2
+52010000,Lightning Bolt,Arrows and bolts,99,2
+52070000,Golden Bolt,Arrows and bolts,99,2
+52030000,Black-Key Bolt,Arrows and bolts,99,2
+52040000,Burred Bolt,Arrows and bolts,99,2
+53030000,Bone Ballista Bolt,Arrows and bolts,20,2
+53000000,Ballista Bolt,Arrows and bolts,20,2
+53020000,Explosive Greatbolt,Arrows and bolts,20,2
+53010000,Lightning Greatbolt,Arrows and bolts,20,2
+53500000,Rabbath's Greatbolt,Arrows and bolts,20,2
+15000,Sliver of Meat,Crafting materials,999,1
+15160,Strip of White Flesh,Crafting materials,999,1
+15010,Beast Liver,Crafting materials,999,1
+15020,Lump of Flesh,Crafting materials,999,1
+15090,Turtle Neck Meat,Crafting materials,999,1
+15030,Beast Blood,Crafting materials,999,1
+15420,Albinauric Bloodclot,Crafting materials,999,1
+15050,Budding Horn,Crafting materials,999,1
+15040,Old Fang,Crafting materials,999,1
+15060,Flight Pinion,Crafting materials,999,1
+15430,Stormhawk Feather,Crafting materials,999,1
+15080,Four-Toed Fowl Foot,Crafting materials,999,1
+15120,Slumbering Egg,Crafting materials,999,1
+15130,Crab Eggs,Crafting materials,999,1
+15140,Land Octopus Ovary,Crafting materials,999,1
+15340,Thin Beast Bones,Crafting materials,999,1
+15341,Hefty Beast Bone,Crafting materials,999,1
+15100,Human Bone Shard,Crafting materials,999,1
+15110,Great Dragonfly Head,Crafting materials,999,1
+20811,Gold Firefly,Crafting materials,999,1
+20810,Silver Firefly,Crafting materials,999,1
+20812,Glintstone Firefly,Crafting materials,999,1
+20802,Smoldering Butterfly,Crafting materials,999,1
+20801,Aeonian Butterfly,Crafting materials,999,1
+20800,Nascent Butterfly,Crafting materials,999,1
+20820,Golden Centipede,Crafting materials,999,1
+15410,Living Jar Shard,Crafting materials,999,1
+20825,Silver Tear Husk,Crafting materials,999,1
+20830,Gold-Tinged Excrement,Crafting materials,999,1
+20831,Blood-Tainted Excrement,Crafting materials,999,1
+20845,Yellow Ember,Crafting materials,999,1
+2015000,Beast Horn,Crafting materials,999,1
+2015010,Spirit Calculus,Crafting materials,999,1
+2015030,Scorpion Liver,Crafting materials,999,1
+2015040,Fly Mold,Crafting materials,999,1
+2015020,Pearlescent Scale,Crafting materials,999,1
+2020030,Ember of Messmer,Crafting materials,999,1
+2020006,Black Pyrefly,Crafting materials,999,1
+2020007,Glintslab Firefly,Crafting materials,999,1
+2020010,Toxic Mossling,Crafting materials,999,1
+2020013,Frozen Maggot,Crafting materials,999,1
+2020016,Winter-Lantern Fly,Crafting materials,999,1
+2020022,Grave Cricket,Crafting materials,999,1
+2020018,Grave Keeper's Brainpan,Crafting materials,999,1
+2020026,Congealed Putrescence,Crafting materials,999,1
+2020031,Blessed Bone Shard,Crafting materials,999,1
+2020019,Horn-Strewn Excrement,Crafting materials,999,1
+2020017,Swollen Grape,Crafting materials,999,1
+20720,Rowa Fruit,Crafting materials,999,1
+20721,Golden Rowa,Crafting materials,999,1
+20722,Rimed Rowa,Crafting materials,999,1
+20690,Herba,Crafting materials,999,1
+20710,Dewkissed Herba,Crafting materials,999,1
+20691,Arteria Leaf,Crafting materials,999,1
+20760,Mushroom,Crafting materials,999,1
+20770,Toxic Mushroom,Crafting materials,999,1
+20761,Melted Mushroom,Crafting materials,999,1
+20680,Erdleaf Flower,Crafting materials,999,1
+20660,Faded Erdleaf Flower,Crafting materials,999,1
+20682,Fire Blossom,Crafting materials,999,1
+20650,Poisonbloom,Crafting materials,999,1
+20652,Fulgurbloom,Crafting materials,999,1
+20681,Altus Bloom,Crafting materials,999,1
+20723,Bloodrose,Crafting materials,999,1
+20654,Grave Violet,Crafting materials,999,1
+20685,Tarnished Golden Sunflower,Crafting materials,999,1
+20683,Golden Sunflower,Crafting materials,999,1
+20651,Trina's Lily,Crafting materials,999,1
+20653,Miquella's Lily,Crafting materials,999,1
+20750,Crystal Bud,Crafting materials,999,1
+20751,Rimed Crystal Bud,Crafting materials,999,1
+20753,Sacramental Bud,Crafting materials,999,1
+20740,Eye of Yelough,Crafting materials,999,1
+15150,Miranda Powder,Crafting materials,999,1
+20775,Root Resin,Crafting materials,999,1
+20840,Cave Moss,Crafting materials,999,1
+20841,Budding Cave Moss,Crafting materials,999,1
+20842,Crystal Cave Moss,Crafting materials,999,1
+2020001,Rada Fruit,Crafting materials,999,1
+2020005,Dewgem,Crafting materials,999,1
+2020002,Redflesh Mushroom,Crafting materials,999,1
+2020003,Whiteflesh Mushroom,Crafting materials,999,1
+2020024,Finger Mimic,Crafting materials,999,1
+2020008,Yellow Fulgurbloom,Crafting materials,999,1
+2020032,Red Fulgurbloom,Crafting materials,999,1
+2020021,Ghostflame Bloom,Crafting materials,999,1
+2020009,Shadow Sunflower,Crafting materials,999,1
+2020011,Scarlet Bud,Crafting materials,999,1
+2020012,Sanguine Amaryllis,Crafting materials,999,1
+2020023,Dragon's Calorbloom,Crafting materials,999,1
+2020014,Deep-Purple Lily,Crafting materials,999,1
+2020015,Nectarblood Burgeon,Crafting materials,999,1
+2020025,Empyrean-Blood Burgeon,Crafting materials,999,1
+2020004,Knot Resin,Crafting materials,999,1
+15400,String,Crafting materials,999,1
+20795,Sanctuary Stone,Crafting materials,999,1
+20780,Cracked Crystal,Crafting materials,999,1
+20850,Volcanic Stone,Crafting materials,999,1
+20852,Formic Rock,Crafting materials,999,1
+20855,Gravel Stone,Crafting materials,999,1
+2020028,Spiritgrave Stone,Crafting materials,999,1
+2020020,Gas Stone,Crafting materials,999,1
+2020033,Nailstone,Crafting materials,999,1
+2020034,Sharp Gravel Stone,Crafting materials,999,1
+2020029,Rauh Burrow,Crafting materials,999,1
+2020035,Furnace Visage,Crafting materials,999,1
+900,Neutralizing Boluses,Food and boluses,99,1
+940,Preserving Boluses,Food and boluses,99,1
+910,Stanching Boluses,Food and boluses,99,1
+920,Thawfrost Boluses,Food and boluses,99,1
+930,Stimulating Boluses,Food and boluses,99,1
+960,Clarifying Boluses,Food and boluses,99,1
+950,Rejuvenating Boluses,Food and boluses,99,1
+1150,Spellproof Dried Liver,Food and boluses,5,1
+2001120,Spellproof Pickled Liver,Food and boluses,5,1
+1160,Fireproof Dried Liver,Food and boluses,5,1
+2001130,Fireproof Pickled Liver,Food and boluses,5,1
+1170,Lightningproof Dried Liver,Food and boluses,5,1
+2001140,Lightningproof Pickled Liver,Food and boluses,5,1
+1180,Holyproof Dried Liver,Food and boluses,5,1
+2001150,Holyproof Pickled Liver,Food and boluses,5,1
+2001160,Opaline Pickled Liver,Food and boluses,5,1
+1110,Immunizing Cured Meat,Food and boluses,10,1
+1120,Invigorating Cured Meat,Food and boluses,10,1
+1130,Clarifying Cured Meat,Food and boluses,10,1
+1140,Dappled Cured Meat,Food and boluses,10,1
+1310,Immunizing White Cured Meat,Food and boluses,10,1
+1320,Invigorating White Cured Meat,Food and boluses,10,1
+1330,Clarifying White Cured Meat,Food and boluses,10,1
+1340,Dappled White Cured Meat,Food and boluses,10,1
+1100,Pickled Turtle Neck,Food and boluses,10,1
+2001170,Well-Pickled Turtle Neck,Food and boluses,10,1
+1210,Exalted Flesh,Food and boluses,10,1
+2001100,Dragon Communion Flesh,Food and boluses,10,1
+2001105,Dragonscale Flesh,Food and boluses,10,1
+2001110,Fingerprint Nostrum,Food and boluses,10,1
+1190,Silver-Pickled Fowl Foot,Food and boluses,10,1
+1200,Gold-Pickled Fowl Foot,Food and boluses,10,1
+2001220,Silver Horn Tender,Food and boluses,10,1
+2001230,Golden Horn Tender,Food and boluses,10,1
+830,Boiled Prawn,Food and boluses,99,1
+820,Boiled Crab,Food and boluses,99,1
+2001200,Scorpion Stew,Food and boluses,1,1
+2001201,Gourmet Scorpion Stew,Food and boluses,1,1
+1235,Raw Meat Dumpling,Food and boluses,3,1
+2001210,Sacred Bloody Flesh,Food and boluses,10,1
+1400,Fire Grease,Greases,10,1
+2001400,Messmerfire Grease,Greases,10,1
+1420,Magic Grease,Greases,10,1
+2001420,Royal Magic Grease,Greases,10,1
+1410,Lightning Grease,Greases,10,1
+2001410,Dragonbolt Grease,Greases,10,1
+1430,Holy Grease,Greases,10,1
+2001430,Golden Grease,Greases,10,1
+2001600,Festive Grease,Greases,10,1
+1460,Poison Grease,Greases,10,1
+1490,Rot Grease,Greases,10,1
+1440,Blood Grease,Greases,10,1
+1470,Freezing Grease,Greases,10,1
+1450,Soporific Grease,Greases,10,1
+2001450,Eternal Sleep Grease,Greases,10,1
+1480,Dragonwound Grease,Greases,10,1
+2001480,Dragon Communion Grease,Greases,10,1
+1690,Shield Grease,Greases,10,1
+1500,Drawstring Fire Grease,Greases,30,1
+2001500,Drawstring Messmerfire Grease,Greases,30,1
+1520,Drawstring Magic Grease,Greases,30,1
+2001520,Drawstring Royal Magic Grease,Greases,30,1
+1510,Drawstring Lightning Grease,Greases,30,1
+2001510,Drawstring Dragonbolt Grease,Greases,30,1
+1530,Drawstring Holy Grease,Greases,30,1
+2001530,Drawstring Golden Grease,Greases,30,1
+1560,Drawstring Poison Grease,Greases,30,1
+1590,Drawstring Rot Grease,Greases,30,1
+1540,Drawstring Blood Grease,Greases,30,1
+1550,Drawstring Soporific Grease,Greases,30,1
+2001550,Drawstring Eternal Sleep Grease,Greases,30,1
+8000,Stonesword Key,Key items,99,1
+8186,Imbued Sword Key,Key items,99,1
+10060,Dragon Heart,Key items,99,1
+2008011,Heart of Bayle,Key items,99,1
+10070,Lost Ashes of War,Key items,99,1
+2130,Celestial Dew,Key items,99,1
+8185,Larval Tear,Key items,99,1
+190,Rune Arc,Other consumables,99,1
+1290,Starlight Shards,Other consumables,10,1
+2000910,Lulling Branch,Other consumables,10,1
+2000900,Blessing of Marika,Other consumables,1,1
+3360,Baldachin's Blessing,Other consumables,1,1
+3361,Radiant Baldachin's Blessing,Other consumables,1,1
+2002100,Ancient Dragon's Blessing,Other consumables,1,1
+810,Rowa Raisin,Other consumables,30,1
+811,Sweet Raisin,Other consumables,30,1
+812,Frozen Raisin,Other consumables,30,1
+2000800,Spirit Raisin,Other consumables,30,1
+2020,Rainbow Stone,Other consumables,99,1
+2030,Glowstone,Other consumables,99,1
+2002000,Polter Stone,Other consumables,99,1
+2100,Soft Cotton,Other consumables,99,1
+2120,Soap,Other consumables,99,1
+2050,Grace Mimic,Other consumables,99,1
+10000,Glass Shard,Other consumables,99,1
+2002120,Iris of Grace,Other consumables,99,1
+2002130,Iris of Occultation,Other consumables,99,1
+2002140,Thiollier's Concoction,Other consumables,99,1
+150,Furlcalling Finger Remedy,Other consumables,999,1
+111,Festering Bloody Finger,Other consumables,99,1
+3510,Spark Aromatic,Perfumes,10,1
+3500,Uplifting Aromatic,Perfumes,10,1
+3580,Poison Spraymist,Perfumes,10,1
+3610,Acid Spraymist,Perfumes,10,1
+3550,Bloodboil Aromatic,Perfumes,10,1
+3520,Ironjar Aromatic,Perfumes,10,1
+300,Fire Pot,Pots,10,1
+301,Redmane Fire Pot,Pots,10,1
+302,Giantsflame Fire Pot,Pots,10,1
+2000300,Hefty Fire Pot,Pots,10,1
+2000680,Hefty Furnace Pot,Pots,10,1
+380,Oil Pot,Pots,10,1
+2000380,Hefty Oil Pot,Pots,10,1
+660,Magic Pot,Pots,10,1
+661,Academy Magic Pot,Pots,10,1
+2000660,Hefty Magic Pot,Pots,10,1
+320,Lightning Pot,Pots,10,1
+321,Ancient Dragonbolt Pot,Pots,10,1
+2000320,Hefty Lightning Pot,Pots,10,1
+2000700,Red Lightning Pot,Pots,10,1
+2000690,Hefty Red Lightning Pot,Pots,10,1
+350,Holy Water Pot,Pots,10,1
+351,Sacred Order Pot,Pots,10,1
+370,Poison Pot,Pots,10,1
+2000370,Hefty Poison Pot,Pots,10,1
+330,Fetid Pot,Pots,10,1
+2000330,Hefty Fetid Pot,Pots,10,1
+670,Rot Pot,Pots,10,1
+2000670,Hefty Rot Pot,Pots,10,1
+340,Swarm Pot,Pots,10,1
+2000340,Hefty Fly Pot,Pots,10,1
+360,Freezing Pot,Pots,10,1
+2000360,Hefty Freezing Pot,Pots,10,1
+640,Sleep Pot,Pots,10,1
+2000740,Eternal Sleep Pot,Pots,10,1
+2000710,Frenzied Flame Pot,Pots,10,1
+2000620,Hefty Frenzied Flame Pot,Pots,10,1
+2000310,Hefty Rock Pot,Pots,10,1
+600,Volcano Pot,Pots,10,1
+2000600,Hefty Volcano Pot,Pots,10,1
+650,Rancor Pot,Pots,10,1
+2000650,Hefty Rancor Pot,Pots,10,1
+630,Cursed-Blood Pot,Pots,10,1
+390,Alluring Pot,Pots,10,1
+391,Beastlure Pot,Pots,10,1
+610,Albinauric Pot,Pots,10,1
+400,Roped Fire Pot,Pots,10,1
+450,Roped Oil Pot,Pots,10,1
+460,Roped Magic Pot,Pots,10,1
+420,Roped Lightning Pot,Pots,10,1
+510,Roped Holy Water Pot,Pots,10,1
+440,Roped Poison Pot,Pots,10,1
+430,Roped Fetid Pot,Pots,10,1
+470,Roped Fly Pot,Pots,10,1
+2000760,Roped Frenzied Flame Pot,Pots,10,1
+490,Roped Volcano Pot,Pots,10,1
+2900,Golden Rune [1],Runes,99,1
+2901,Golden Rune [2],Runes,99,1
+2902,Golden Rune [3],Runes,99,1
+2903,Golden Rune [4],Runes,99,1
+2904,Golden Rune [5],Runes,99,1
+2905,Golden Rune [6],Runes,99,1
+2906,Golden Rune [7],Runes,99,1
+2907,Golden Rune [8],Runes,99,1
+2908,Golden Rune [9],Runes,99,1
+2909,Golden Rune [10],Runes,99,1
+2910,Golden Rune [11],Runes,99,1
+2911,Golden Rune [12],Runes,99,1
+2912,Golden Rune [13],Runes,99,1
+2913,Numen's Rune,Runes,99,1
+2914,Hero's Rune [1],Runes,99,1
+2915,Hero's Rune [2],Runes,99,1
+2916,Hero's Rune [3],Runes,99,1
+2917,Hero's Rune [4],Runes,99,1
+2918,Hero's Rune [5],Runes,99,1
+2919,Lord's Rune,Runes,99,1
+2002951,Broken Rune,Runes,99,1
+2002952,Shadow Realm Rune [1],Runes,99,1
+2002953,Shadow Realm Rune [2],Runes,99,1
+2002954,Shadow Realm Rune [3],Runes,99,1
+2002955,Shadow Realm Rune [4],Runes,99,1
+2002956,Shadow Realm Rune [5],Runes,99,1
+2002957,Shadow Realm Rune [6],Runes,99,1
+2002958,Shadow Realm Rune [7],Runes,99,1
+2002950,Leda's Rune,Runes,99,1
+2002959,Rune of an Unsung Hero,Runes,99,1
+2002960,Marika's Rune,Runes,99,1
+1710,Bone Dart,Throwables,40,1
+1720,Poisonbone Dart,Throwables,40,1
+1740,Crystal Dart,Throwables,40,1
+1700,Throwing Dagger,Throwables,40,1
+1730,Kukri,Throwables,30,1
+1750,Fan Daggers,Throwables,40,1
+2001710,Dragon Communion Harpoon,Throwables,5,1
+1760,Ruin Fragment,Throwables,999,1
+2020027,Roundrock,Throwables,999,1
+1840,Poisoned Stone,Throwables,20,1
+1841,Poisoned Stone Clump,Throwables,20,1
+1830,Explosive Stone,Throwables,20,1
+1831,Explosive Stone Clump,Throwables,20,1
+3050,Glintstone Scrap,Throwables,10,1
+3051,Large Glintstone Scrap,Throwables,10,1
+3030,Cuckoo Glintstone,Throwables,10,1
+2003200,Glinting Nail,Throwables,10,1
+3060,Gravity Stone Fan,Throwables,10,1
+3070,Gravity Stone Chunk,Throwables,10,1
+2003190,Fire Spritestone,Throwables,10,1
+2003001,Spritestone,Throwables,10,1
+2003180,Fire Coil,Throwables,10,1
+2003160,Surging Frenzied Flame,Throwables,10,1
+2001700,Innard Meat,Throwables,40,1
+2003150,Call of Tibia,Throwables,10,1
+3320,Scriptstone,Throwables,10,1
+3310,Warming Stone,Throwables,10,1
+2003310,Sunwarmth Stone,Throwables,10,1
+3311,Frenzyflame Stone,Throwables,10,1
+3350,Bewitching Branch,Throwables,10,1
+2003350,Charming Branch,Throwables,10,1
+2003170,Golden Vow,Throwables,10,1
+10100,Smithing Stone [1],Upgrade materials,999,1
+10101,Smithing Stone [2],Upgrade materials,999,1
+10102,Smithing Stone [3],Upgrade materials,999,1
+10103,Smithing Stone [4],Upgrade materials,999,1
+10104,Smithing Stone [5],Upgrade materials,999,1
+10105,Smithing Stone [6],Upgrade materials,999,1
+10106,Smithing Stone [7],Upgrade materials,999,1
+10107,Smithing Stone [8],Upgrade materials,999,1
+10140,Ancient Dragon Smithing Stone,Upgrade materials,999,1
+10160,Somber Smithing Stone [1],Upgrade materials,999,1
+10161,Somber Smithing Stone [2],Upgrade materials,999,1
+10162,Somber Smithing Stone [3],Upgrade materials,999,1
+10163,Somber Smithing Stone [4],Upgrade materials,999,1
+10164,Somber Smithing Stone [5],Upgrade materials,999,1
+10165,Somber Smithing Stone [6],Upgrade materials,999,1
+10166,Somber Smithing Stone [7],Upgrade materials,999,1
+10167,Somber Smithing Stone [8],Upgrade materials,999,1
+10200,Somber Smithing Stone [9],Upgrade materials,999,1
+10168,Somber Ancient Dragon Smithing Stone,Upgrade materials,999,1
+10900,Grave Glovewort [1],Upgrade materials,999,1
+10901,Grave Glovewort [2],Upgrade materials,999,1
+10902,Grave Glovewort [3],Upgrade materials,999,1
+10903,Grave Glovewort [4],Upgrade materials,999,1
+10904,Grave Glovewort [5],Upgrade materials,999,1
+10905,Grave Glovewort [6],Upgrade materials,999,1
+10906,Grave Glovewort [7],Upgrade materials,999,1
+10907,Grave Glovewort [8],Upgrade materials,999,1
+10908,Grave Glovewort [9],Upgrade materials,999,1
+10909,Great Grave Glovewort,Upgrade materials,999,1
+10910,Ghost Glovewort [1],Upgrade materials,999,1
+10911,Ghost Glovewort [2],Upgrade materials,999,1
+10912,Ghost Glovewort [3],Upgrade materials,999,1
+10913,Ghost Glovewort [4],Upgrade materials,999,1
+10914,Ghost Glovewort [5],Upgrade materials,999,1
+10915,Ghost Glovewort [6],Upgrade materials,999,1
+10916,Ghost Glovewort [7],Upgrade materials,999,1
+10917,Ghost Glovewort [8],Upgrade materials,999,1
+10918,Ghost Glovewort [9],Upgrade materials,999,1
+10919,Great Ghost Glovewort,Upgrade materials,999,1

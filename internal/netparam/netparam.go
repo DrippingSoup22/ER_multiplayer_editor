@@ -4,11 +4,10 @@
 package netparam
 
 import (
-	"bytes"
 	"encoding/binary"
-	"errors"
 	"fmt"
 	"math"
+	"slices"
 	"strconv"
 
 	reg "github.com/DrippingSoup22/ER_shared/regulation"
@@ -40,15 +39,6 @@ const (
 	U8
 )
 
-// Confidence is how well a field's in-game effect is established.
-type Confidence int
-
-const (
-	Confirmed         Confidence = iota // consistent with game data and community findings
-	CommunityInferred                   // inferred from community testing, not documented
-	Unconfirmed                         // possibly unused in Elden Ring
-)
-
 // Field is one editable value of the row.
 type Field struct {
 	Key, Label        string
@@ -56,11 +46,9 @@ type Field struct {
 	Offset            int
 	Kind              Kind
 	Min, Max, Default float64
-	Advanced          bool // shown only in Advanced mode
-	Confidence        Confidence
-	Warning           string // an operational caveat
+	Hidden            bool   // not shown by the editor: only Reset to vanilla changes it
+	Warning           string // a real risk to the player, if there is one
 	Short, Long       string // the summary and the full explanation
-	Details           string // technical notes for Advanced mode
 }
 
 // Format shows a value without a trailing ".0", and a float to two decimals:
@@ -97,10 +85,11 @@ func (v Values) Clone() Values {
 	return out
 }
 
-// Equal reports whether both hold the same value for every field.
+// Equal reports whether both hold the same bits for every field, so a NaN a
+// file holds is no change.
 func (v Values) Equal(other Values) bool {
 	for _, f := range Fields {
-		if v[f.Key] != other[f.Key] {
+		if math.Float64bits(v[f.Key]) != math.Float64bits(other[f.Key]) {
 			return false
 		}
 	}
@@ -110,15 +99,16 @@ func (v Values) Equal(other Values) bool {
 // Preset is one of a view's named value sets. Nil Values means the view's
 // shipped defaults.
 type Preset struct {
-	Name, Description string
-	Values            Values
+	Name   string
+	Values Values
 }
 
-// FieldsOf lists a view's fields; standard mode leaves out the advanced ones.
-func FieldsOf(view View, advanced bool) []Field {
+// FieldsOf lists the fields of a view that the editor shows: the hidden ones
+// are left out.
+func FieldsOf(view View) []Field {
 	var out []Field
 	for _, f := range Fields {
-		if f.View == view && (advanced || !f.Advanced) {
+		if f.View == view && !f.Hidden {
 			out = append(out, f)
 		}
 	}
@@ -134,11 +124,11 @@ func Defaults() Values {
 	return out
 }
 
-// Apply returns values with the preset's settings for the fields of view that
-// the mode shows; the rest are left as they are.
-func (p Preset) Apply(view View, values Values, advanced bool) Values {
+// Apply returns values with the preset's settings for the shown fields of
+// view; the hidden ones and the other views' are left as they are.
+func (p Preset) Apply(view View, values Values) Values {
 	out := values.Clone()
-	for _, f := range FieldsOf(view, advanced) {
+	for _, f := range FieldsOf(view) {
 		switch {
 		case p.Values == nil:
 			out[f.Key] = f.Default
@@ -151,89 +141,49 @@ func (p Preset) Apply(view View, values Values, advanced bool) Values {
 	return out
 }
 
-// Validate checks every field's range and the three cross-field rules the
-// game's sign pool and Hunter search depend on.
-func Validate(values Values) error {
+// Problem is why values cannot be saved: a message and the keys of every field
+// it involves, so a view can mark them.
+type Problem struct {
+	Keys    []string
+	Message string
+}
+
+func (p *Problem) Error() string { return p.Message }
+
+// Validate checks every field's range, the three cross-field rules the game's
+// sign pool and Hunter search depend on, and that the sparse-area refresh is
+// either its shipped bits or at least Paramdex's minimum of 1 s. A field, and
+// a rule, is checked only when one of its fields differs from was (the values
+// the file holds; nil for none), so an odd value the file already has never
+// blocks a save.
+// A refusal is a *Problem.
+func Validate(values, was Values) error {
+	unchanged := func(key string) bool {
+		return was != nil && math.Float64bits(values[key]) == math.Float64bits(was[key])
+	}
 	for _, f := range Fields {
+		if unchanged(f.Key) {
+			continue
+		}
 		v, ok := values[f.Key]
 		if !ok || math.IsNaN(v) || math.IsInf(v, 0) || v < f.Min || v > f.Max {
-			return fmt.Errorf("%s must be %s-%s, got %s", f.Label, f.Format(f.Min), f.Format(f.Max), f.Format(v))
+			return &Problem{[]string{f.Key}, fmt.Sprintf("%s must be %s-%s, got %s", f.Label, f.Format(f.Min), f.Format(f.Max), f.Format(v))}
 		}
+	}
+	changed := func(keys ...string) bool {
+		return slices.ContainsFunc(keys, func(k string) bool { return !unchanged(k) })
 	}
 	switch {
-	case values["reloadSignCellCount"] > values["reloadSignTotalCount"]:
-		return errors.New("the per-cell sign cap must not exceed the total sign pool")
-	case values["reloadSignTotalCount"] > values["singGetMax"]:
-		return errors.New("the total sign pool must not exceed the sign buffer cap")
-	case values["reloadSearchCoopBlueMin"] > values["reloadSearchCoopBlueMax"]:
-		return errors.New("the co-op search minimum must not exceed its maximum")
+	case changed("reloadSignCellCount", "reloadSignTotalCount") && values["reloadSignCellCount"] > values["reloadSignTotalCount"]:
+		return &Problem{[]string{"reloadSignCellCount", "reloadSignTotalCount"}, "the per-cell sign cap must not exceed the total sign pool"}
+	case changed("reloadSignTotalCount", "singGetMax") && values["reloadSignTotalCount"] > values["singGetMax"]:
+		return &Problem{[]string{"reloadSignTotalCount", "singGetMax"}, "the total sign pool must not exceed the sign buffer cap"}
+	case changed("reloadSearchCoopBlueMin", "reloadSearchCoopBlueMax") && values["reloadSearchCoopBlueMin"] > values["reloadSearchCoopBlueMax"]:
+		return &Problem{[]string{"reloadSearchCoopBlueMin", "reloadSearchCoopBlueMax"}, "the co-op search minimum must not exceed its maximum"}
+	case !unchanged("reloadSignIntervalTime1") && values["reloadSignIntervalTime1"] != sparseRefreshShipped && values["reloadSignIntervalTime1"] < 1:
+		return &Problem{[]string{"reloadSignIntervalTime1"}, "the sparse-area refresh interval must be the shipped value or at least 1 s"}
 	}
 	return nil
-}
-
-// ErrPCSave refuses a PC save: the PC game downloads vanilla network
-// parameters at every login, so an edit there would never take effect.
-var ErrPCSave = errors.New("this is a PC save; the PC game replaces these parameters at every login, so only PS4 saves are edited")
-
-// Save is an opened PS4 save.
-type Save struct {
-	Path       string
-	Values     Values // as the save holds them
-	regulation *reg.Regulation
-}
-
-// Open reads a decrypted PS4 save.
-func Open(path string) (*Save, error) {
-	regulation, err := reg.Load(path)
-	if err != nil {
-		return nil, err
-	}
-	if regulation.Platform != reg.PS4 {
-		return nil, ErrPCSave
-	}
-	values, err := read(regulation.BND4)
-	if err != nil {
-		return nil, err
-	}
-	return &Save{Path: path, Values: values, regulation: regulation}, nil
-}
-
-// Write validates values and writes a new save at outPath, which may replace a
-// file the user chose but never the input. The written file is reopened and
-// every value must read back before it takes the output's name.
-func (s *Save) Write(outPath string, values Values) error {
-	if err := Validate(values); err != nil {
-		return err
-	}
-	edited := *s.regulation
-	edited.BND4 = bytes.Clone(s.regulation.BND4)
-	data, err := row(edited.BND4)
-	if err != nil {
-		return err
-	}
-	for _, f := range Fields {
-		put(data[f.Offset:], f.Kind, values[f.Key])
-	}
-	output, _, err := reg.Build(&edited)
-	if err != nil {
-		return err
-	}
-	return reg.ReplaceAtomicValidated(s.Path, outPath, output, func(candidate string) error {
-		written, err := reg.Load(candidate)
-		if err != nil {
-			return err
-		}
-		got, err := read(written.BND4)
-		if err != nil {
-			return err
-		}
-		for _, f := range Fields {
-			if get(data[f.Offset:], f.Kind) != got[f.Key] {
-				return fmt.Errorf("%s reads back as %s", f.Label, f.Format(got[f.Key]))
-			}
-		}
-		return nil
-	})
 }
 
 // row is NetworkParam's single row, checked against the measured layout so a
@@ -255,7 +205,8 @@ func row(bnd4 []byte) ([]byte, error) {
 	return data[r.DataOffset : r.DataOffset+layout.RowSize], nil
 }
 
-func read(bnd4 []byte) (Values, error) {
+// Read is the values the BND4's NetworkParam row holds.
+func Read(bnd4 []byte) (Values, error) {
 	data, err := row(bnd4)
 	if err != nil {
 		return nil, err
@@ -265,6 +216,30 @@ func read(bnd4 []byte) (Values, error) {
 		values[f.Key] = get(data[f.Offset:], f.Kind)
 	}
 	return values, nil
+}
+
+// Apply validates values and writes them into the BND4's NetworkParam row, in
+// place. A field whose bits equal the row's is not checked (a hidden one is not
+// written either).
+func Apply(bnd4 []byte, values Values) error {
+	was, err := Read(bnd4)
+	if err != nil {
+		return err
+	}
+	if err := Validate(values, was); err != nil {
+		return err
+	}
+	data, err := row(bnd4)
+	if err != nil {
+		return err
+	}
+	for _, f := range Fields {
+		if f.Hidden && math.Float64bits(values[f.Key]) == math.Float64bits(was[f.Key]) {
+			continue
+		}
+		put(data[f.Offset:], f.Kind, values[f.Key])
+	}
+	return nil
 }
 
 func get(b []byte, kind Kind) float64 {
