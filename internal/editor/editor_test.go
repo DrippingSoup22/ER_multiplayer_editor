@@ -30,6 +30,18 @@ func save(t *testing.T, env, fallback string) string {
 	return path
 }
 
+// The public build takes the published ER_shared, and v3.0.0 crashed on Open
+// because that release lacked ItemLotParam_map. Unlike the tests that read a
+// save, this one runs in CI and in publish.py.
+func TestPublishedSharedKnowsEveryTableTheEditorReads(t *testing.T) {
+	for _, table := range []string{"EquipParamGoods", "EquipParamWeapon", "ItemLotParam_map",
+		"MenuCommonParam", "NetworkParam", "RoleParam", "SpEffectParam"} {
+		if _, ok := reg.LayoutFor(table); !ok {
+			t.Errorf("ER_shared has no layout for %s", table)
+		}
+	}
+}
+
 func baselinePath(t *testing.T) string {
 	return save(t, "ER_SAVE", filepath.Join("..", "..", "..", "ER_research", "save_file", "memory-1.17.3.dat"))
 }

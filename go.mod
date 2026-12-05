@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	gioui.org v0.10.1
-	github.com/DrippingSoup22/ER_shared v0.2.0
+	github.com/DrippingSoup22/ER_shared v0.3.0
 	github.com/ncruces/zenity v0.10.14
 	golang.org/x/exp/shiny v0.0.0-20250408133849-7e4ce0ab07d0
 	golang.org/x/image v0.26.0
